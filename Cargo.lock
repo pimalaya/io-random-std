@@ -105,7 +105,7 @@ checksum = "e17592d60ebacc7d5e169f4663c5f84f9161cc90328abcfe8456f41e4dfcb284"
 [[package]]
 name = "io-free"
 version = "0.1.0"
-source = "git+https://github.com/pimalaya/io-free?branch=master#0492a3abdaec6061af9433c20178429fd9d0c25c"
+source = "git+https://github.com/pimalaya/io-free?branch=master#219b3ac94fdc71cf74141141a7df852e742505d6"
 
 [[package]]
 name = "io-random"
